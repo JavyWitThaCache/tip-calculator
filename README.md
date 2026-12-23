@@ -9,4 +9,4 @@ A phone-friendly tip calculator with judgmental flavor text.
 - Under 10%: If you ain't got no money take ya BROKE ASS HOME (app turns red)
 - Split the check, copy a summary, add to home screen
 
-Built from a Python project by Javy.
+Built from a Python project by JavyWitThaCache.
