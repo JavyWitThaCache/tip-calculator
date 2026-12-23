@@ -2,6 +2,11 @@
 
 All notable changes to the Tip Calculator app.
 
+## v1.4 — 2026-12-23
+- Offline support: the app now stores a copy of itself on the phone
+  (service worker, sw.js) and opens with no internet after the first visit.
+  Updates still arrive when back online.
+
 ## v1.3 — 2026-12-23
 - Added a proper home-screen icon (gold $ coin over a receipt on deep green)
   for iPhone and Android; replaces the plain letter tile.
