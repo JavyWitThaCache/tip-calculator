@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Tip Calculator" />
 <meta name="application-name" content="Tip Calculator" />
 <!-- Bump app-version on every change so older copies detect the update. -->
-<meta name="app-version" content="1.0" />
+<meta name="app-version" content="1.2" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3d2a'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' font-weight='700' fill='%23ffd166' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E" />
 <title>Tip Calculator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -378,11 +378,11 @@
     next to your other apps, ready for the next check.</p>
     <div class="update-box">
       <div class="update-row">
-        <span class="version-label">v1.0</span>
+        <span class="version-label">v1.2</span>
         <button type="button" class="btn ghost update-btn" id="update-btn">Check for updates</button>
       </div>
       <p class="update-status" id="update-status" aria-live="polite"></p>
-      <a class="update-link" id="update-link" href="https://muse.ai/s/tip-calculator-cr6y9jxu2wxiy/Lf_g5wuGhVQIkg9D1f_zZ3vueDNqnG9QK8tyo4Qh-c4" target="_blank" rel="noopener" hidden>Open latest version</a>
+      <a class="update-link" id="update-link" href="https://javywitthacache.github.io/tip-calculator/" target="_blank" rel="noopener" hidden>Open latest version</a>
     </div>
   </footer>
 </div>
@@ -522,7 +522,7 @@
     // The verdict, straight from the original tiers.
     if (state.tipPercent >= 20) {
       stamp.className = "stamp great";
-      stamp.textContent = "TRRAAAAA!";
+      stamp.textContent = "WEPA!";
     } else if (state.tipPercent >= 10) {
       stamp.className = "stamp ok";
       stamp.textContent = "Do better";
@@ -688,8 +688,8 @@
   var updateStatus = document.getElementById("update-status");
   var updateLink = document.getElementById("update-link");
   var versionMeta = document.querySelector('meta[name="app-version"]');
-  var currentVersion = versionMeta ? versionMeta.getAttribute("content") : "1.0";
-  var latestUrl = "https://muse.ai/s/tip-calculator-cr6y9jxu2wxiy/Lf_g5wuGhVQIkg9D1f_zZ3vueDNqnG9QK8tyo4Qh-c4";
+  var currentVersion = versionMeta ? versionMeta.getAttribute("content") : "1.2";
+  var latestUrl = "https://javywitthacache.github.io/tip-calculator/";
 
   function compareVersions(a, b) {
     var pa = String(a).split(".").map(function (n) { return parseInt(n, 10) || 0; });
